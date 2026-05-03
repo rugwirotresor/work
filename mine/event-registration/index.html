@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+    <!-- We connect to our CSS file here -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- This adds the blue shadow over the image -->
+    <div class="blue-shadow">
+
+        <!-- This keeps everything in the middle -->
+        <div class="center-box">
+
+            <!-- The big title at the top -->
+            <header>
+                <h1>EVENT REGISTRATION FORM</h1>
+            </header>
+
+            <main>
+                <!-- This is the glass box for the form -->
+                <section class="form-box">
+
+                    <!-- The form where users enter data -->
+                    <form id="myForm">
+
+                        <!-- Name Input -->
+                        <div class="row-style">
+                            <label for="nameInput">Your Name</label>
+                            <div class="input-holder">
+                                <input type="text" id="nameInput" placeholder="Enter your full name" required>
+                            </div>
+                        </div>
+
+                        <!-- Email Input -->
+                        <div class="row-style">
+                            <label for="emailInput">Your Email</label>
+                            <div class="input-holder">
+                                <input type="email" id="emailInput" placeholder="Enter your email address" required>
+                            </div>
+                        </div>
+
+                        <!-- Phone Input -->
+                        <div class="row-style">
+                            <label for="phoneInput">Phone Number</label>
+                            <div class="input-holder">
+                                <input type="tel" id="phoneInput" placeholder="Enter your phone number" required>
+                            </div>
+                        </div>
+
+                        <!-- Country Input -->
+                        <div class="row-style">
+                            <label for="countryInput">Country</label>
+                            <div class="input-holder">
+                                <input type="text" id="countryInput" placeholder="e.g. Rwanda, USA" required>
+                            </div>
+                        </div>
+
+                        <!-- Participation Dropdown -->
+                        <div class="row-style">
+                            <label for="typeInput">Participation</label>
+                            <div class="input-holder">
+                                <select id="typeInput" required>
+                                    <option value="">Select Option</option>
+                                    <option value="Performer">Performer</option>
+                                    <option value="Volunteer">Volunteer</option>
+                                    <option value="Attendee">Attendee</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Gender Radio Buttons -->
+                        <div class="stack-style">
+                            <p class="main-label">Choose Your Gender</p>
+                            <div class="radio-list">
+                                <label><input type="radio" name="gender" value="Male" required> Male</label>
+                                <label><input type="radio" name="gender" value="Female" required> Female</label>
+                            </div>
+                        </div>
+
+                        <!-- Terms Checkbox -->
+                        <div class="stack-style">
+                            <div class="check-list">
+                                <label>
+                                    <input type="checkbox" id="termsInput" required>
+                                    I agree to the rules
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <button type="submit" class="blue-button">Submit</button>
+
+                        <!-- Success Message (Hidden by default) -->
+                        <div id="successText" class="success-message hide">
+                            Registration Successful!
+                        </div>
+                    </form>
+                </section>
+
+                <!-- This is the  box for the table -->
+                <section class="table-box">
+                    <h2>List of Participants</h2>
+
+                    <!-- Search input -->
+                    <div class="search-row">
+                        <input type="text" id="searchBox" placeholder="Search by name...">
+                    </div>
+
+                    <!-- The Table -->
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Type</th>
+                                <th>Country</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tableBody">
+                            <!-- Javascript will put data here -->
+                        </tbody>
+                    </table>
+                </section>
+            </main>
+
+        </div>
+    </div>
+
+    <!-- We connect to my JavaScript file here -->
+    <script src="script.js"></script>
+</body>
+
+</html>
